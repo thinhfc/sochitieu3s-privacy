@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chính sách quyền riêng tư · Sổ Chi Tiêu 3s</title>
+<style>
+:root{--bg:#faf7f4;--fg:#231a15;--muted:#6f625a;--line:#e6dcd4;--accent:#b83a00}
+@media(prefers-color-scheme:dark){:root{--bg:#120d0a;--fg:#f5eee9;--muted:#b3a59b;--line:#372b24;--accent:#ff9a5c}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1{font-size:1.8rem;line-height:1.25;margin:0 0 .25rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem}
+a{color:var(--accent)}
+.meta,nav{color:var(--muted);font-size:.95rem}
+nav{margin-bottom:2rem}
+section+section{margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--line)}
+li{margin:.35rem 0}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#vi">Tiếng Việt</a> · <a href="#en">English</a></nav>
+
+<section id="vi">
+<h1>Chính sách quyền riêng tư</h1>
+<p class="meta">Ứng dụng: Sổ Chi Tiêu 3s (iPhone, iPad) · Nhà phát triển: Thinh Nguyen · Hiệu lực từ 18/12/2026</p>
+
+<p>Bạn dùng được ứng dụng mà không cần tài khoản. Khi đó, các khoản chi của bạn chỉ nằm trên máy. Ứng dụng không có quảng cáo, không bán dữ liệu và không theo dõi bạn qua ứng dụng hay trang web khác.</p>
+
+<h2>Dữ liệu lưu trên máy</h2>
+<p>Khoản chi, ghi chú, danh mục, hạn mức, mục tiêu tiết kiệm, khoản định kỳ, tài khoản nhận tiền VietQR, ảnh đại diện bạn tự chọn và cài đặt được lưu trên máy. Nếu bạn bật sao lưu iCloud cho máy, các dữ liệu này có thể nằm trong bản sao lưu đó.</p>
+
+<h2>Khi bạn đăng nhập và sao lưu</h2>
+<p>Đăng nhập bằng Apple hoặc Google là tuỳ chọn. Dữ liệu chi tiêu chỉ được gửi lên khi bạn bấm sao lưu. Chúng tôi dùng Firebase của Google để lưu:</p>
+<ul>
+<li><strong>Tài khoản:</strong> email, tên và đường dẫn ảnh đại diện mà Apple hoặc Google cung cấp, cùng mã người dùng. Nếu bạn chọn ẩn email với Apple, chúng tôi chỉ nhận địa chỉ chuyển tiếp.</li>
+<li><strong>Bản sao lưu:</strong> khoản chi (số tiền, ngày, danh mục, ghi chú, địa điểm dạng chữ nếu có), danh mục, hạn mức, mục tiêu tiết kiệm và khoản định kỳ.</li>
+</ul>
+<p>Dữ liệu này chỉ dùng để đăng nhập, sao lưu và khôi phục. Ứng dụng không lấy vị trí GPS.</p>
+
+<h2>Dịch vụ bên ngoài</h2>
+<div class="table"><table>
+<tr><th>Dịch vụ</th><th>Khi nào</th><th>Dữ liệu gửi đi</th></tr>
+<tr><td>Firebase (Google)</td><td>Đăng nhập, sao lưu</td><td>Dữ liệu ở mục trên, địa chỉ IP và thông tin kỹ thuật để vận hành dịch vụ</td></tr>
+<tr><td>Google Sign-In</td><td>Đăng nhập bằng Google</td><td>Thông tin đăng nhập và thông tin thiết bị do Google xử lý</td></tr>
+<tr><td>Gravatar</td><td>Tài khoản đã đăng nhập nhưng chưa có ảnh đại diện</td><td>Mã băm MD5 của email, để tìm ảnh đại diện</td></tr>
+<tr><td>VietQR.io</td><td>Xem trước mã QR trong phần Tài khoản nhận tiền VietQR</td><td>Mã ngân hàng, số tài khoản và tên chủ tài khoản bạn đã nhập</td></tr>
+<tr><td>Apple</td><td>Ghi bằng giọng nói; kiểm tra phiên bản mới</td><td>Giọng nói được nhận dạng ngay trên máy nếu máy hỗ trợ ngôn ngữ đó, nếu không sẽ gửi tới Apple để nhận dạng. Ứng dụng không lưu bản ghi âm.</td></tr>
+</table></div>
+<p>Các dịch vụ này có thể xử lý dữ liệu trên máy chủ ngoài Việt Nam, theo chính sách riêng của họ: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://automattic.com/privacy/">Gravatar (Automattic)</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.vietqr.io/">VietQR.io</a>.</p>
+
+<h2>Quyền truy cập trên máy</h2>
+<ul>
+<li><strong>Micrô và Nhận dạng giọng nói:</strong> chỉ khi bạn chạm nút mic.</li>
+<li><strong>Máy ảnh và Ảnh:</strong> để đặt ảnh đại diện, hoặc lưu ảnh hoá đơn chia tiền.</li>
+<li><strong>Thông báo:</strong> chỉ khi bạn bật nhắc ghi chi tiêu.</li>
+</ul>
+<p>Bạn có thể tắt các quyền này trong phần Cài đặt của iOS.</p>
+
+<h2>Lưu giữ và xoá dữ liệu</h2>
+<ul>
+<li>Bản sao lưu được giữ cho tới khi bạn xoá tài khoản.</li>
+<li>Xoá một khoản trên máy không xoá khoản đó khỏi bản sao lưu đã tạo trước đó.</li>
+<li>Để xoá tài khoản và bản sao lưu, vào <strong>Cài đặt → Xoá tài khoản</strong> trong ứng dụng, hoặc liên hệ theo địa chỉ bên dưới. Thao tác này cũng xoá dữ liệu của ứng dụng trên máy.</li>
+<li>Nếu không đăng nhập, gỡ ứng dụng sẽ xoá dữ liệu trên máy.</li>
+</ul>
+
+<h2>Quyền của bạn</h2>
+<p>Bạn có thể yêu cầu xem, sửa, nhận bản sao hoặc xoá dữ liệu của mình, hoặc rút lại sự đồng ý, bằng cách liên hệ với chúng tôi.</p>
+
+<h2>Trẻ em</h2>
+<p>Ứng dụng không hướng tới trẻ em dưới 13 tuổi và chúng tôi không chủ ý thu thập dữ liệu của trẻ em.</p>
+
+<h2>Thay đổi và liên hệ</h2>
+<p>Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày hiệu lực. Mọi câu hỏi xin gửi tới: <a href="https://www.facebook.com/thinhxuan">facebook.com/thinhxuan</a></p>
+</section>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="meta">App: Sổ Chi Tiêu 3s (iPhone, iPad) · Developer: Thinh Nguyen · Effective December 18, 2026</p>
+
+<p>You can use the app without an account. In that case your expenses stay on your device. The app has no ads, does not sell data, and does not track you across other apps or websites.</p>
+
+<h2>Data stored on your device</h2>
+<p>Expenses, notes, categories, limits, savings goals, recurring expenses, your VietQR receiving account, a profile photo you choose, and settings are stored on your device. If you use iCloud device backup, they may be included in that backup.</p>
+
+<h2>If you sign in and back up</h2>
+<p>Signing in with Apple or Google is optional. Expense data is uploaded only when you tap the backup button. We use Google Firebase to store:</p>
+<ul>
+<li><strong>Account:</strong> the email, name and profile photo link provided by Apple or Google, and a user ID. If you hide your email with Apple, we receive only the relay address.</li>
+<li><strong>Backup:</strong> expenses (amount, date, category, note, and place as text if present), categories, limits, savings goals and recurring expenses.</li>
+</ul>
+<p>We use this data only for sign-in, backup and restore. The app does not access GPS location.</p>
+
+<h2>External services</h2>
+<div class="table"><table>
+<tr><th>Service</th><th>When</th><th>Data sent</th></tr>
+<tr><td>Firebase (Google)</td><td>Sign-in and backup</td><td>The data above, plus IP address and technical information needed to run the service</td></tr>
+<tr><td>Google Sign-In</td><td>When you sign in with Google</td><td>Sign-in and device information processed by Google</td></tr>
+<tr><td>Gravatar</td><td>Signed-in accounts without a profile photo</td><td>An MD5 hash of your email, to look up a photo</td></tr>
+<tr><td>VietQR.io</td><td>QR preview in VietQR receiving account</td><td>The bank code, account number and account name you entered</td></tr>
+<tr><td>Apple</td><td>Voice logging; checking for a new version</td><td>Speech is recognized on your device when it supports the language; otherwise audio is sent to Apple for recognition. The app does not keep recordings.</td></tr>
+</table></div>
+<p>These services may process data on servers outside your country under their own policies: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://automattic.com/privacy/">Gravatar (Automattic)</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.vietqr.io/">VietQR.io</a>.</p>
+
+<h2>Device permissions</h2>
+<ul>
+<li><strong>Microphone and Speech Recognition:</strong> only when you tap the mic button.</li>
+<li><strong>Camera and Photos:</strong> to set a profile photo or save a split-bill receipt image.</li>
+<li><strong>Notifications:</strong> only if you turn on the expense reminder.</li>
+</ul>
+<p>You can turn these off in iOS Settings.</p>
+
+<h2>Retention and deletion</h2>
+<ul>
+<li>Backups are kept until you delete your account.</li>
+<li>Deleting an entry on your device does not remove it from a backup made earlier.</li>
+<li>To delete your account and backup, go to <strong>Settings → Delete account</strong> in the app, or contact us below. This also erases the app's data on your device.</li>
+<li>If you never signed in, removing the app deletes the data on your device.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>You may ask to access, correct, receive a copy of, or delete your data, or withdraw consent, by contacting us.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect their data.</p>
+
+<h2>Changes and contact</h2>
+<p>When this policy changes we update this page and its effective date. Questions: <a href="https://www.facebook.com/thinhxuan">facebook.com/thinhxuan</a></p>
+</section>
+</main>
+</body>
+</html>
